@@ -25,7 +25,7 @@
   --space-gutter:20px;
   --space-margin:24px;
 
-  --font-display: 'Epilogue', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
   --font-body:    'Plus Jakarta Sans', sans-serif;
 
   --radius-sm: 6px;
@@ -1072,3 +1072,13 @@ footer {
 .pista{font-size:.8rem;color:var(--color-text-faint)}
 .whatsapp-btn{animation:late 2.4s ease-in-out infinite}
 @keyframes late{50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}}
+
+/* ===== extras ===== */
+.hero-card h1 em{background:linear-gradient(90deg,#e0b25a,#fff3c9,#e0b25a);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brillo 3.5s linear infinite}
+@keyframes brillo{to{background-position:-200% 0}}
+#hilo{position:fixed;top:0;left:0;height:4px;width:0;z-index:200;background:repeating-linear-gradient(90deg,#e0b25a 0 12px,transparent 12px 18px);filter:drop-shadow(0 0 4px #e0b25a);transition:width .1s}
+.producto-card:hover .producto-badge{animation:salta .5s ease 2}
+@keyframes salta{50%{transform:translateY(-6px) rotate(-6deg)}}
+.nosotros p+p{margin-top:12px;font-weight:600;color:var(--primary)}
+@media(prefers-reduced-motion:reduce){.hero-card h1 em,.producto-card:hover .producto-badge{animation:none}}
+@media(min-width:1000px){.productos-grid{grid-template-columns:repeat(3,1fr)}}

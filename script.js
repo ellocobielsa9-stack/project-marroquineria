@@ -424,3 +424,15 @@ if ("IntersectionObserver" in window) {
     }, { threshold: 0.12 });
     document.querySelectorAll(".producto-card, .feature-item, .local").forEach(el => { el.classList.add("rv"); io.observe(el); });
 }
+
+
+// =========================
+// HILO DE COSTURA (barra de progreso al hacer scroll)
+// =========================
+const hilo = document.getElementById("hilo");
+function actualizarHilo() {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    if (hilo) hilo.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+}
+addEventListener("scroll", actualizarHilo, { passive: true });
+actualizarHilo();
